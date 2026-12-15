@@ -1,0 +1,2 @@
+Place your exported Edge Impulse Arduino Library (.zip) file in this folder for backup, 
+and import it into Arduino IDE via: Sketch > Include Library > Add .ZIP Library.
